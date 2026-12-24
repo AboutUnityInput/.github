@@ -17,6 +17,8 @@
 
 ## 相关项目
 
+- [MidiJack](https://github.com/AboutUnityInput/MidiJack) 提供 Unity MIDI 设备输入。
+
 [Game-Challenge/TouchScript](https://github.com/Game-Challenge/TouchScript)
 
 ## 相关专题
