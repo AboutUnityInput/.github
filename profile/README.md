@@ -19,7 +19,7 @@
 
 - [MidiJack](https://github.com/AboutUnityInput/MidiJack) 提供 Unity MIDI 设备输入。
 
-[Game-Challenge/TouchScript](https://github.com/Game-Challenge/TouchScript)
+- [TouchScript](https://github.com/AboutUnityInput/TouchScript) 提供多点触控和手势识别。
 
 ## 相关专题
 
